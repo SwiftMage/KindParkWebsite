@@ -78,15 +78,11 @@ p { margin: 0; }
     text-decoration: none;
 }
 .button:hover { background: var(--cream); color: var(--night); }
-.hero-art {
-    min-width: 0;
-    border: 1px solid var(--line);
-    border-radius: 49% 49% 0.9rem 0.9rem / 43% 43% 0.9rem 0.9rem;
-    overflow: hidden;
-    background: var(--panel);
-    box-shadow: 0 26px 85px #05061278;
+.hero-art { min-width: 0; }
+.hero-art img {
+    width: 100%;
+    mask-image: radial-gradient(ellipse closest-side at 49% 44%, #000 26%, #000b 50%, transparent 100%);
 }
-.hero-art img { width: 100%; }
 .features { border-top: 1px solid var(--line); padding-block: clamp(3.25rem, 6vw, 6rem); }
 .feature-heading { margin-bottom: clamp(2rem, 4vw, 3.5rem); }
 .features h2, .availability h2, .policy h1 {
