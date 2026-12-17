@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 620">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#9dccfc"/>
+      <stop offset=".36" stop-color="#dfebfc"/>
+      <stop offset=".62" stop-color="#ffd7c2"/>
+      <stop offset="1" stop-color="#fce6cc"/>
+    </linearGradient>
+    <radialGradient id="sunrise">
+      <stop stop-color="#fff6c7"/>
+      <stop offset=".35" stop-color="#ffdbbe" stop-opacity=".88"/>
+      <stop offset="1" stop-color="#ffd3cd" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#fbeddb"/>
+      <stop offset=".22" stop-color="#d0dcf2"/>
+      <stop offset="1" stop-color="#8cb5e7"/>
+    </linearGradient>
+    <linearGradient id="haze">
+      <stop stop-color="#f5f8fd"/>
+      <stop offset=".28" stop-color="#f5f8fd" stop-opacity=".98"/>
+      <stop offset=".53" stop-color="#f5f8fd" stop-opacity=".56"/>
+      <stop offset=".83" stop-color="#f5f8fd" stop-opacity="0"/>
+    </linearGradient>
+    <path id="fir" d="M0 0l-3 18 2-1-5 12 3-1-6 15 4-2-8 15 6-2-10 14 7-2-9 15 8-3-12 17 10-2-12 14 22-4v10h6v-10l22 4-11-15 8 3-11-17 9 3-11-16 8 2-11-14 6 3-8-16 5 2-6-14 3 1-5-12 2 1Z"/>
+    <g id="grove">
+      <use xlink:href="#fir" transform="translate(0 34) scale(.7)"/>
+      <use xlink:href="#fir" transform="translate(16 16) scale(.84)"/>
+      <use xlink:href="#fir" transform="translate(33 40) scale(.64)"/>
+      <use xlink:href="#fir" x="52"/>
+      <use xlink:href="#fir" transform="translate(73 27) scale(.78)"/>
+      <use xlink:href="#fir" transform="translate(92 10) scale(.9)"/>
+    </g>
+    <path id="bird" d="M0 0q10 0 14 8Q19 0 32 0 21 3 14 13 10 5 0 0"/>
+  </defs>
+  <rect width="1440" height="620" fill="url(#sky)"/>
+  <ellipse cx="1350" cy="298" rx="490" ry="315" fill="url(#sunrise)"/>
+  <circle cx="1350" cy="298" r="68" fill="#fff8d7"/>
+  <g fill="white" opacity=".45">
+    <path d="M765 175q106-6 132-10l18-1 29 4 101 2-67 5Z"/>
+    <path d="M1165 216q87-14 115-9l40 5 51 2Z"/>
+    <path d="M1250 235l124-3 31-4 35-1v9Z"/>
+    <path d="M534 301l170-17 40 4 77-6 169 11Z"/>
+  </g>
+  <g fill="#526687">
+    <use xlink:href="#bird" transform="translate(1260 92) rotate(-12) scale(.79)"/>
+    <use xlink:href="#bird" transform="translate(1303 68) rotate(9) scale(.54)"/>
+    <use xlink:href="#bird" transform="translate(1312 113) rotate(-3) scale(.43)"/>
+  </g>
+  <path fill="#d6c1d7" d="M0 426l400-91 180-15 202 55 263-12 97-50 20 8 53 13 41-15 22-4 26-12 26 6 41-19 18 5 51-29v269H0Z"/>
+  <path fill="#b1b5d9" d="M0 421l255-111 67-29 32 9 60 38 57-12 33 14 47-17 49 11 44 30 48-11 77 13 90 36 161-17 217 12 79-29 28-6 60-25 36-8v226H0Z"/>
+  <path fill="#829dca" d="M0 356l235 34 133-17 108 21 101-20 103-42 101 46 198 19 54-15 89-14 99 27 54-10 74-25 43-20 48-31v224H0Z"/>
+  <path fill="#597fae" d="M0 375l260 65 82-12 96 7 87-16 53-18 81 11 110 35 265 4 171-21 83-15 49-18 65-31 38-10v164H0Z"/>
+  <path fill="#355d8e" d="M1440 384l-57 34-40 12-87 25-53 9-144 18h381Z"/>
+  <rect y="470" width="1440" height="150" fill="url(#lake)"/>
+  <g stroke="#fff2e4" stroke-width="2" opacity=".65">
+    <path d="M490 495h156m-71 11h127m-66 28h99m524-25h125m-103 24h76m-163 14h131m-31 30h69m-662 22h49"/>
+    <path d="M522 542h170m-78 29h123m500 2h34m36-82h94m-393 94h145"/>
+  </g>
+  <g fill="#294f79">
+    <path d="M1440 440l-63 11-49 21-75 15 121 5 66 13Z"/>
+    <use xlink:href="#grove" transform="translate(1330 444) scale(.36)"/>
+    <use xlink:href="#grove" transform="translate(1370 412) scale(.59)"/>
+    <use xlink:href="#grove" transform="translate(1408 384) scale(.85)"/>
+  </g>
+  <g fill="#234870">
+    <path d="M1440 527l-99 49-63 15-90 29h252Z"/>
+    <use xlink:href="#grove" transform="translate(1300 534) scale(.74)"/>
+    <use xlink:href="#grove" transform="translate(1360 462) scale(1.1)"/>
+    <use xlink:href="#fir" transform="translate(1423 370) scale(1.9)"/>
+  </g>
+  <rect width="1440" height="620" fill="url(#haze)"/>
+</svg>
