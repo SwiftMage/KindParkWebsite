@@ -121,6 +121,12 @@ main {
     border-radius: 22% !important;
 }
 
+.app-image-placeholder img.app-icon-nightly {
+    width: 85% !important;
+    max-height: 85% !important;
+    max-width: 100% !important;
+}
+
 .app-info {
     padding: 1.5rem;
     flex-grow: 1;
