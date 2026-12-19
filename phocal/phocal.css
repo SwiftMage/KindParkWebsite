@@ -42,3 +42,6 @@ footer { font-size: .9rem; }
   .photos span { border-width: 3px; font-size: 1rem; }
   .brand img { width: 48px; height: 48px; }
 }
+.walkthrough { width: min(92%, 1160px); margin: 0 auto 4rem; overflow-x: auto; border-radius: 1.5rem; }
+.walkthrough img { display: block; width: 100%; min-width: 1050px; height: auto; }
+.walkthrough:focus-visible { outline: 3px solid #cb5010; outline-offset: 5px; }
